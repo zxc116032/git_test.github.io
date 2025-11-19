@@ -7,5 +7,6 @@ package src.main.java;
 public class module1 {
     public static void main(String[] args) {
         System.out.println("module1");
+        System.out.println("优化module1");
     }
 }
